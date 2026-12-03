@@ -1,0 +1,1182 @@
+{
+  "report_title": "MathAPI Database — Project and Content Report",
+  "report_version": "1.0",
+  "project_summary": "MathAPI is a structured mathematics content database organized into 12 topic areas. Each topic contains explanations, formulae, worked examples, multiple-choice questions, and learning sources.",
+  "scope": {
+    "basis": "Counts and classifications extracted from the supplied final ZIP archive.",
+    "coverage": [
+      "Archive and JSON inventory",
+      "Topic metadata and subtopic coverage",
+      "Explanation, formula, worked-example, question and source counts",
+      "Question difficulty and question-type distributions",
+      "Correct-answer position distribution",
+      "Source type and domain distribution"
+    ],
+    "interpretation": "Word counts are approximate text counts from explanation JSON content. Question-type totals are tag counts and may overlap because a question can have multiple tags. This is a descriptive database report, not an independent mathematical re-solution of every question."
+  },
+  "database_overview": {
+    "topics": 12,
+    "topic_json_files": 60,
+    "json_files_including_root_metadata": 61,
+    "explanation_sections": 129,
+    "approx_explanation_words": 18943,
+    "formula_records": 276,
+    "worked_examples": 60,
+    "questions": 582,
+    "source_entries": 52,
+    "subtopics": 145,
+    "prerequisites": 55,
+    "related_topic_entries": 58
+  },
+  "topic_summary": [
+    {
+      "topic_id": "01_number_system",
+      "topic_name": "Number System",
+      "branch": [
+        "Number Theory"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 15,
+      "approx_explanation_words": 2426,
+      "formula_records": 26,
+      "worked_examples": 5,
+      "questions": 34,
+      "sources": 5,
+      "website_sources": 3,
+      "youtube_sources": 2,
+      "subtopics": 15,
+      "prerequisites": 3,
+      "related_topics": 5,
+      "question_difficulty": {
+        "Beginner": 4,
+        "Intermediate": 20,
+        "Advanced": 10
+      },
+      "question_types": {
+        "Numerical": 20,
+        "Higher Order Thinking Skills": 17,
+        "Conceptual": 17,
+        "Word Problem": 5,
+        "To Prove": 1,
+        "Case Based": 2
+      },
+      "answer_distribution": {
+        "A": 8,
+        "B": 8,
+        "C": 9,
+        "D": 9
+      },
+      "subtopic_names": [
+        "Natural Numbers",
+        "Whole Numbers",
+        "Integers",
+        "Rational Numbers",
+        "Irrational Numbers",
+        "Real Numbers",
+        "Properties of Real Numbers",
+        "Decimal Expansions of Real Numbers",
+        "Prime and Composite Numbers",
+        "Divisibility Rules",
+        "Euclid's Division Lemma",
+        "HCF and LCM",
+        "Fundamental Theorem of Arithmetic",
+        "Laws of Exponents",
+        "Surds and Radicals"
+      ],
+      "prerequisite_names": [
+        "Understanding of Numbers",
+        "Operations on Numbers",
+        "Fractions and Decimals"
+      ],
+      "related_topic_names": [
+        "Complex Numbers",
+        "Divisibility and Prime Numbers",
+        "Modular Arithmetic",
+        "Congruences",
+        "Diophantine Equations"
+      ],
+      "source_entries": [
+        {
+          "title": "Classification of Numbers",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/types-of-numbers/"
+        },
+        {
+          "title": "Classification of Numbers Guide",
+          "type": "YouTube",
+          "url": "https://youtu.be/vbPUS-0Wbv4?si=lipOIo61l625nmH_"
+        },
+        {
+          "title": "Laws of Exponents Guide",
+          "type": "YouTube",
+          "url": "https://youtu.be/fYI4uDrbEW0?si=og-0ENKZJ0y1nHUu"
+        },
+        {
+          "title": "Square Root of 2 Wikipedia",
+          "type": "Website",
+          "url": "https://en.wikipedia.org/wiki/Square_root_of_2"
+        },
+        {
+          "title": "Properties of Real Numbers",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/properties-of-real-numbers/"
+        }
+      ]
+    },
+    {
+      "topic_id": "02_polynomials",
+      "topic_name": "Polynomials",
+      "branch": [
+        "Algebra"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 11,
+      "approx_explanation_words": 1735,
+      "formula_records": 21,
+      "worked_examples": 5,
+      "questions": 39,
+      "sources": 6,
+      "website_sources": 3,
+      "youtube_sources": 3,
+      "subtopics": 16,
+      "prerequisites": 5,
+      "related_topics": 5,
+      "question_difficulty": {
+        "Beginner": 5,
+        "Intermediate": 26,
+        "Advanced": 8
+      },
+      "question_types": {
+        "Numerical": 30,
+        "Higher Order Thinking Skills": 25,
+        "Conceptual": 20,
+        "Word Problem": 2,
+        "Case Based": 2
+      },
+      "answer_distribution": {
+        "A": 9,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      "subtopic_names": [
+        "Introduction to Polynomials",
+        "Types of Polynomials",
+        "Degree of a Polynomial",
+        "Quadratic Polynomials",
+        "Cubic Polynomials",
+        "Higher-Degree Polynomials",
+        "Zeroes of a Polynomial",
+        "Geometrical Representation of Zeroes",
+        "Relationship Between Zeroes and Coefficients",
+        "Algebraic Identities",
+        "Factorisation of Polynomials",
+        "Rational Root Theorem",
+        "Remainder Theorem",
+        "Factor Theorem",
+        "Division Algorithm for Polynomials",
+        "Synthetic Division Method"
+      ],
+      "prerequisite_names": [
+        "Algebraic Expressions",
+        "Basic Algebraic Identities",
+        "Basic Factorisation",
+        "Linear Equations in One Variable",
+        "Laws of Exponents"
+      ],
+      "related_topic_names": [
+        "Polynomial Equations",
+        "Remainder Theorem",
+        "Factor Theorem",
+        "Complex Roots of Polynomials",
+        "Higher-Degree Equations"
+      ],
+      "source_entries": [
+        {
+          "title": "Graph of Polynomial Functions",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/graph-of-polynomial-functions/"
+        },
+        {
+          "title": "About Vieta's Formula",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/vietas-formula/"
+        },
+        {
+          "title": "Synthetic Division of Polynomials Guide",
+          "type": "YouTube",
+          "url": "https://youtu.be/FxHWoUOq2iQ?si=QQgDpYDIh_pAReaI"
+        },
+        {
+          "title": "Idea of Algebraic Identities",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/algebraic-identities/"
+        },
+        {
+          "title": "Remainder Theorem Guide",
+          "type": "YouTube",
+          "url": "https://youtu.be/p1lSRAeEMR0?si=nSivm0L5QSbBLJ6F"
+        },
+        {
+          "title": "Factoring Trinomials Guide",
+          "type": "YouTube",
+          "url": "https://youtu.be/-4jANGlJRSY?si=DDK0Z8zWPVCeBh5Q"
+        }
+      ]
+    },
+    {
+      "topic_id": "03_system_of_lines",
+      "topic_name": "System Of Lines",
+      "branch": [
+        "Algebra"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 9,
+      "approx_explanation_words": 1280,
+      "formula_records": 14,
+      "worked_examples": 5,
+      "questions": 35,
+      "sources": 4,
+      "website_sources": 2,
+      "youtube_sources": 2,
+      "subtopics": 12,
+      "prerequisites": 3,
+      "related_topics": 5,
+      "question_difficulty": {
+        "Beginner": 4,
+        "Intermediate": 21,
+        "Advanced": 10
+      },
+      "question_types": {
+        "Numerical": 30,
+        "Higher Order Thinking Skills": 20,
+        "Conceptual": 6,
+        "Word Problem": 16
+      },
+      "answer_distribution": {
+        "A": 9,
+        "B": 8,
+        "C": 9,
+        "D": 9
+      },
+      "subtopic_names": [
+        "Introduction to Linear Equations in Two Variables",
+        "Graphical Representation of Linear Equations",
+        "Pair of Linear Equations in Two Variables",
+        "Graphical Method",
+        "Consistent and Inconsistent Systems",
+        "Dependent and Independent Equations",
+        "Conditions for Number of Solutions",
+        "Substitution Method",
+        "Elimination Method",
+        "Cross-Multiplication Method",
+        "Word Problems on Linear Equations",
+        "Applications of Linear Equations"
+      ],
+      "prerequisite_names": [
+        "Linear Equations in One Variable",
+        "Algebraic Expressions",
+        "Basics of Cartesian Coordinate System"
+      ],
+      "related_topic_names": [
+        "Systems of Linear Equations in Three Variables",
+        "Matrices",
+        "Determinants",
+        "Linear Algebra",
+        "Systems of Nonlinear Equations"
+      ],
+      "source_entries": [
+        {
+          "title": "Introduction to System of Linear Equations",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/engineering-mathematics/system-linear-equations/"
+        },
+        {
+          "title": "Graphing Linear Equation in Two Variables",
+          "type": "Website",
+          "url": "https://flexbooks.ck12.org/cbook/ck-12-cbse-math-class-9/section/4.3/primary/lesson/graph-of-a-linear-equation-in-two-variables/"
+        },
+        {
+          "title": "Linear Relationships Guide",
+          "type": "YouTube",
+          "url": "https://youtu.be/0ofTvk9uAl8?si=bYr82RTCmIT8vytX"
+        },
+        {
+          "title": "Methods of solving System of Linear Equations",
+          "type": "YouTube",
+          "url": "https://youtu.be/oKqtgz2eo-Y?si=A3TQKpYTQjS7tIQV"
+        }
+      ]
+    },
+    {
+      "topic_id": "04_quadratic_equations",
+      "topic_name": "Quadratic Equations",
+      "branch": [
+        "Algebra"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 8,
+      "approx_explanation_words": 1166,
+      "formula_records": 13,
+      "worked_examples": 5,
+      "questions": 49,
+      "sources": 4,
+      "website_sources": 3,
+      "youtube_sources": 1,
+      "subtopics": 12,
+      "prerequisites": 5,
+      "related_topics": 5,
+      "question_difficulty": {
+        "Beginner": 13,
+        "Intermediate": 24,
+        "Advanced": 12
+      },
+      "question_types": {
+        "Numerical": 36,
+        "Higher Order Thinking Skills": 21,
+        "Conceptual": 18,
+        "Word Problem": 14
+      },
+      "answer_distribution": {
+        "A": 13,
+        "B": 12,
+        "C": 12,
+        "D": 12
+      },
+      "subtopic_names": [
+        "Introduction to Quadratic Equations",
+        "Standard Form of Quadratic Equations",
+        "Roots and Zeroes of Quadratic Equations",
+        "Factorisation Method",
+        "Completing the Square Method",
+        "Quadratic Formula",
+        "Discriminant",
+        "Nature of Roots",
+        "Relationship Between Roots and Coefficients",
+        "Formation of Quadratic Equations",
+        "Word Problems on Quadratic Equations",
+        "Applications of Quadratic Equations"
+      ],
+      "prerequisite_names": [
+        "Algebraic Expressions",
+        "Factorisation",
+        "Algebraic Identities",
+        "Linear Equations in One Variable",
+        "Polynomials"
+      ],
+      "related_topic_names": [
+        "Complex Numbers",
+        "Polynomial Equations",
+        "Nature of Roots",
+        "Relations Between Roots and Coefficients",
+        "Higher-Degree Equations"
+      ],
+      "source_entries": [
+        {
+          "title": "Quadratic Formula Wikipedia",
+          "type": "Website",
+          "url": "https://en.wikipedia.org/wiki/Quadratic_formula"
+        },
+        {
+          "title": "Quadratic Equations Desmos Graphing Calculator",
+          "type": "Website",
+          "url": "https://www.desmos.com/calculator/pfdwlq5qhth"
+        },
+        {
+          "title": "Quadratic Equations Guide",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/quadratic-equations/"
+        },
+        {
+          "title": "Solving Quadratic Equations by Factorization",
+          "type": "YouTube",
+          "url": "https://youtu.be/qeByhTF8WEw?si=g-qv4QIBChsu7pbb"
+        }
+      ]
+    },
+    {
+      "topic_id": "05_arithmetic_progression",
+      "topic_name": "Arithmetic Progression",
+      "branch": [
+        "Algebra"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 8,
+      "approx_explanation_words": 1162,
+      "formula_records": 14,
+      "worked_examples": 5,
+      "questions": 70,
+      "sources": 5,
+      "website_sources": 3,
+      "youtube_sources": 2,
+      "subtopics": 15,
+      "prerequisites": 5,
+      "related_topics": 5,
+      "question_difficulty": {
+        "Beginner": 0,
+        "Intermediate": 45,
+        "Advanced": 25
+      },
+      "question_types": {
+        "Numerical": 63,
+        "Higher Order Thinking Skills": 36,
+        "Conceptual": 9,
+        "Word Problem": 11,
+        "Case Based": 1
+      },
+      "answer_distribution": {
+        "A": 17,
+        "B": 18,
+        "C": 17,
+        "D": 18
+      },
+      "subtopic_names": [
+        "Introduction to Sequences",
+        "Introduction to Arithmetic Progression",
+        "Common Difference",
+        "General Term of an AP",
+        "Finding the Number of Terms",
+        "Middle Term of an AP",
+        "Finding Missing Terms",
+        "Arithmetic Mean",
+        "Inserting Arithmetic Means",
+        "Properties of Arithmetic Progressions",
+        "nth Term as a Linear Function",
+        "Sum of First n Terms of an AP",
+        "Sum of n Terms as a Quadratic Function",
+        "Word Problems on AP",
+        "Applications of Arithmetic Progressions"
+      ],
+      "prerequisite_names": [
+        "Number Patterns",
+        "Sequences",
+        "Basic Algebra",
+        "Linear Equations",
+        "Summation of Natural Numbers"
+      ],
+      "related_topic_names": [
+        "Geometric Progression",
+        "Harmonic Progression",
+        "Arithmetic-Geometric Progression",
+        "Infinite Series",
+        "Sequences and Series"
+      ],
+      "source_entries": [
+        {
+          "title": "Arithmetic and Geometric Progression",
+          "type": "YouTube",
+          "url": "https://youtu.be/gua96ju_FBk?si=sFR3xC0wTKMuDiPe"
+        },
+        {
+          "title": "Arithmetic Progression Guide",
+          "type": "YouTube",
+          "url": "https://youtu.be/XZJdyPkCxuE?si=B8NyiC5cpXz08ET8"
+        },
+        {
+          "title": "Introduction to Arithmetic Progression?",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/what-is-arithmetic-progression/"
+        },
+        {
+          "title": "Sequence Wikipedia",
+          "type": "Website",
+          "url": "https://en.wikipedia.org/wiki/Sequence"
+        },
+        {
+          "title": "Arithmetic Progression Wikipedia",
+          "type": "Website",
+          "url": "https://en.wikipedia.org/wiki/Arithmetic_progression"
+        }
+      ]
+    },
+    {
+      "topic_id": "06_coordinate_geometry",
+      "topic_name": "Coordinate Geometry",
+      "branch": [
+        "Coordinate Geometry"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 10,
+      "approx_explanation_words": 1335,
+      "formula_records": 16,
+      "worked_examples": 5,
+      "questions": 45,
+      "sources": 4,
+      "website_sources": 1,
+      "youtube_sources": 3,
+      "subtopics": 14,
+      "prerequisites": 6,
+      "related_topics": 7,
+      "question_difficulty": {
+        "Beginner": 1,
+        "Intermediate": 29,
+        "Advanced": 15
+      },
+      "question_types": {
+        "Numerical": 37,
+        "Higher Order Thinking Skills": 21,
+        "Conceptual": 7,
+        "Case Based": 3
+      },
+      "answer_distribution": {
+        "A": 11,
+        "B": 11,
+        "C": 12,
+        "D": 11
+      },
+      "subtopic_names": [
+        "Introduction to Coordinate Geometry",
+        "Cartesian Coordinate System",
+        "X-axis and Y-axis",
+        "Quadrants",
+        "Coordinates of a Point",
+        "Distance Formula",
+        "Midpoint Formula",
+        "Section Formula",
+        "Internal and External Division of a Line Segment",
+        "Collinearity of Points",
+        "Area of a Triangle Using Coordinates",
+        "Centroid of a Triangle",
+        "Slope of a Line",
+        "Equation of a Straight Line"
+      ],
+      "prerequisite_names": [
+        "Cartesian Coordinate System",
+        "Coordinate Axes",
+        "Plotting Points",
+        "Distance Between Two Points",
+        "Basic Geometry",
+        "Algebraic Expressions"
+      ],
+      "related_topic_names": [
+        "Straight Lines",
+        "Circles in Coordinate Geometry",
+        "Conic Sections",
+        "Parabola",
+        "Ellipse",
+        "Hyperbola",
+        "Three-Dimensional Geometry"
+      ],
+      "source_entries": [
+        {
+          "title": "Introduction of Coordinate Geometry",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/uses-of-co-ordinate-geometry/"
+        },
+        {
+          "title": "Distance Formula Derivation and Use",
+          "type": "YouTube",
+          "url": "https://youtu.be/wzQstigxbuo"
+        },
+        {
+          "title": "Coordinate Geometry Basics and Problems",
+          "type": "YouTube",
+          "url": "https://youtu.be/PXnAKcBipKM"
+        },
+        {
+          "title": "Area of Triangle using Coordinate Geometry",
+          "type": "YouTube",
+          "url": "https://youtu.be/70zQzMPNIKQ"
+        }
+      ]
+    },
+    {
+      "topic_id": "07_triangles",
+      "topic_name": "Triangles",
+      "branch": [
+        "Geometry"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 13,
+      "approx_explanation_words": 2327,
+      "formula_records": 22,
+      "worked_examples": 5,
+      "questions": 48,
+      "sources": 5,
+      "website_sources": 4,
+      "youtube_sources": 1,
+      "subtopics": 13,
+      "prerequisites": 3,
+      "related_topics": 3,
+      "question_difficulty": {
+        "Beginner": 0,
+        "Intermediate": 22,
+        "Advanced": 26
+      },
+      "question_types": {
+        "Numerical": 29,
+        "Higher Order Thinking Skills": 9,
+        "Conceptual": 21,
+        "Word Problem": 4,
+        "To Prove": 18
+      },
+      "answer_distribution": {
+        "A": 12,
+        "B": 12,
+        "C": 12,
+        "D": 12
+      },
+      "subtopic_names": [
+        "Introduction to Triangles",
+        "Types of Triangles",
+        "Angle Sum Property",
+        "Exterior Angle Property",
+        "Congruence of Triangles",
+        "Triangle Inequality",
+        "Midpoint Theorem",
+        "Similarity of Triangles",
+        "Thales' Theorem",
+        "Pythagorean Theorem",
+        "Areas of Similar Triangles",
+        "Perimeter and Area Ratios",
+        "Median and Altitude Properties"
+      ],
+      "prerequisite_names": [
+        "Basic Geometrical Concepts",
+        "Lines and Angles Properties",
+        "Properties of Quadrilaterals"
+      ],
+      "related_topic_names": [
+        "Advanced Euclidean Geometry",
+        "Trigonometry Foundations",
+        "Advanced Theorems"
+      ],
+      "source_entries": [
+        {
+          "title": "Congruency of Triangles",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/congruence-of-triangles/"
+        },
+        {
+          "title": "Similarity of Triangles",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/similar-triangles/"
+        },
+        {
+          "title": "Pythagorean Theorem Wikipedia",
+          "type": "Website",
+          "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem"
+        },
+        {
+          "title": "Components of Traingles Intractive Review",
+          "type": "Website",
+          "url": "https://flexbooks.ck12.org/cbook/ck-12-cbse-maths-class-7/section/6.1/primary/lesson/triangle-review/"
+        },
+        {
+          "title": "Triangles Top Must-Known Theorems",
+          "type": "YouTube",
+          "url": "https://youtu.be/4bxXOfr5tXQ?si=xgWYUKhLCbQaRVGn"
+        }
+      ]
+    },
+    {
+      "topic_id": "08_circles",
+      "topic_name": "Circles",
+      "branch": [
+        "Geometry"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 14,
+      "approx_explanation_words": 1982,
+      "formula_records": 20,
+      "worked_examples": 5,
+      "questions": 48,
+      "sources": 4,
+      "website_sources": 3,
+      "youtube_sources": 1,
+      "subtopics": 14,
+      "prerequisites": 5,
+      "related_topics": 3,
+      "question_difficulty": {
+        "Beginner": 0,
+        "Intermediate": 18,
+        "Advanced": 30
+      },
+      "question_types": {
+        "Numerical": 22,
+        "Higher Order Thinking Skills": 10,
+        "Conceptual": 26,
+        "Word Problem": 2,
+        "To Prove": 24
+      },
+      "answer_distribution": {
+        "A": 12,
+        "B": 12,
+        "C": 14,
+        "D": 10
+      },
+      "subtopic_names": [
+        "Introduction to Circles",
+        "Basic Terminology of Circles",
+        "Chords and Their Properties",
+        "Equal Chords, Equal Angles and Equal Distances",
+        "Perpendicular from Centre to Chord",
+        "Angle Subtended by an Arc",
+        "Angles in the Same Segment",
+        "Angle in a Semicircle",
+        "Cyclic Quadrilaterals",
+        "Tangents to a Circle",
+        "Radius-Tangent Perpendicularity",
+        "Tangents from an External Point",
+        "Alternate Segment Theorem",
+        "Power of a Point"
+      ],
+      "prerequisite_names": [
+        "Basic Geometrical Concepts",
+        "Angles and Their Properties",
+        "Properties of Triangles",
+        "Properties of Quadrilaterals",
+        "Basic Circle Terminology"
+      ],
+      "related_topic_names": [
+        "Advanced Circle Geometry",
+        "Conic Sections",
+        "Coordinate Geometry of Circles"
+      ],
+      "source_entries": [
+        {
+          "title": "Circle Terminologies",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/circles/"
+        },
+        {
+          "title": "Cyclic Quadrilateral Wikipedia",
+          "type": "Website",
+          "url": "https://en.wikipedia.org/wiki/Cyclic_quadrilateral"
+        },
+        {
+          "title": "Tangents to a Circle",
+          "type": "Website",
+          "url": "https://en.wikipedia.org/wiki/Tangent_lines_to_circles"
+        },
+        {
+          "title": "Circles Top Must-Known Theorems",
+          "type": "YouTube",
+          "url": "https://youtu.be/u2OYPDu_mhk?si=TYYVsGpczspqneE6"
+        }
+      ]
+    },
+    {
+      "topic_id": "09_trigonometry",
+      "topic_name": "Trigonometry",
+      "branch": [
+        "Trigonometry"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 8,
+      "approx_explanation_words": 1234,
+      "formula_records": 19,
+      "worked_examples": 5,
+      "questions": 50,
+      "sources": 5,
+      "website_sources": 2,
+      "youtube_sources": 3,
+      "subtopics": 5,
+      "prerequisites": 5,
+      "related_topics": 5,
+      "question_difficulty": {
+        "Beginner": 0,
+        "Intermediate": 32,
+        "Advanced": 18
+      },
+      "question_types": {
+        "Numerical": 27,
+        "Higher Order Thinking Skills": 28,
+        "Conceptual": 11,
+        "To Prove": 14
+      },
+      "answer_distribution": {
+        "A": 13,
+        "B": 11,
+        "C": 14,
+        "D": 12
+      },
+      "subtopic_names": [
+        "Introduction to Trigonometry",
+        "Trigonometric Ratios",
+        "Trigonometric Ratios of Standard Angles",
+        "Trigonometric Ratios of Complementary Angles",
+        "Pythagorean Trigonometric Identities"
+      ],
+      "prerequisite_names": [
+        "Right-Angled Triangles",
+        "Pythagorean Theorem",
+        "Similarity of Triangles",
+        "Ratios and Proportions",
+        "Basic Algebra"
+      ],
+      "related_topic_names": [
+        "Higher Trigonometric Identities",
+        "Trigonometric Functions",
+        "Trigonometric Equations",
+        "Inverse Trigonometric Functions",
+        "Trigonometric Graphs"
+      ],
+      "source_entries": [
+        {
+          "title": "Introduction to Trigonometry",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/introduction-to-trigonometry-class-10-maths-notes-chapter-8/"
+        },
+        {
+          "title": "Complete Trigonometry Guide",
+          "type": "Website",
+          "url": "https://www.khanacademy.org/math/trigonometry"
+        },
+        {
+          "title": "Trigonometry Top 10 Must Knowns",
+          "type": "YouTube",
+          "url": "https://youtu.be/v4eUxyMip0c?si=ojpe7mCy0aPQVSGL"
+        },
+        {
+          "title": "Pythagorean Identities",
+          "type": "YouTube",
+          "url": "https://youtu.be/TpADRvW8zm8?si=Sy9uuj9ZfGLhMhSv"
+        },
+        {
+          "title": "Trigonometry for Beginners",
+          "type": "YouTube",
+          "url": "https://youtu.be/Liuipcb5_8U?si=ViGMqgVjSMOiVF10"
+        }
+      ]
+    },
+    {
+      "topic_id": "10_applications_of_trigonometry",
+      "topic_name": "Applications Of Trigonometry",
+      "branch": [
+        "Trigonometry"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 9,
+      "approx_explanation_words": 1350,
+      "formula_records": 14,
+      "worked_examples": 5,
+      "questions": 32,
+      "sources": 2,
+      "website_sources": 1,
+      "youtube_sources": 1,
+      "subtopics": 7,
+      "prerequisites": 5,
+      "related_topics": 2,
+      "question_difficulty": {
+        "Beginner": 0,
+        "Intermediate": 30,
+        "Advanced": 2
+      },
+      "question_types": {
+        "Numerical": 31,
+        "Higher Order Thinking Skills": 3,
+        "Word Problem": 29,
+        "Case Based": 2
+      },
+      "answer_distribution": {
+        "A": 7,
+        "B": 8,
+        "C": 8,
+        "D": 9
+      },
+      "subtopic_names": [
+        "Applications of Trigonometry",
+        "Line of Sight",
+        "Angle of Elevation",
+        "Angle of Depression",
+        "Heights and Distances",
+        "Applications in Geometry",
+        "Real-Life Applications of Trigonometry"
+      ],
+      "prerequisite_names": [
+        "Trigonometric Ratios and Standard Values",
+        "Pythagorean Theorem",
+        "Similarity of Triangles",
+        "Properties of Right-Angled Triangles",
+        "Basic Geometry"
+      ],
+      "related_topic_names": [
+        "Vectors",
+        "Three-Dimensional Geometry"
+      ],
+      "source_entries": [
+        {
+          "title": "Applications of Trigonometry",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/applications-of-trigonometry/"
+        },
+        {
+          "title": "Trigonometry Applications Guide",
+          "type": "YouTube",
+          "url": "https://youtu.be/sCyQ9DcDp2E?si=XFtXOB4XYwfG4wVa"
+        }
+      ]
+    },
+    {
+      "topic_id": "11_mensuration",
+      "topic_name": "Mensuration",
+      "branch": [
+        "Geometry"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 8,
+      "approx_explanation_words": 1269,
+      "formula_records": 56,
+      "worked_examples": 5,
+      "questions": 66,
+      "sources": 4,
+      "website_sources": 2,
+      "youtube_sources": 2,
+      "subtopics": 8,
+      "prerequisites": 5,
+      "related_topics": 5,
+      "question_difficulty": {
+        "Beginner": 0,
+        "Intermediate": 42,
+        "Advanced": 24
+      },
+      "question_types": {
+        "Numerical": 61,
+        "Higher Order Thinking Skills": 32,
+        "Conceptual": 6,
+        "Word Problem": 30
+      },
+      "answer_distribution": {
+        "A": 18,
+        "B": 16,
+        "C": 17,
+        "D": 15
+      },
+      "subtopic_names": [
+        "Introduction to 2D Figures",
+        "Quadrilaterals Mensuration",
+        "Triangle Mensuration",
+        "Circles Mensuration: Sectors and Segments",
+        "Introduction to 3D Figures",
+        "Common 3D Figures",
+        "Volume, TSA and CSA",
+        "Combination and Conversion of Solids"
+      ],
+      "prerequisite_names": [
+        "Perimeter and Area",
+        "Properties of 2D Shapes",
+        "Area of Triangles",
+        "Area and Circumference of Circles",
+        "Basic Geometrical Solids"
+      ],
+      "related_topic_names": [
+        "Advanced Surface Areas and Volumes",
+        "Three-Dimensional Geometry",
+        "Surface Area and Volume of Cones and Spheres",
+        "Applications of Integration",
+        "Volumes of Revolution"
+      ],
+      "source_entries": [
+        {
+          "title": "2-Dimensional Shapes Mensuration",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/aptitude/2d-mensuration/"
+        },
+        {
+          "title": "3-Dimensional Shapes Mensuration",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/surface-area-and-volume-of-3d-shapes/"
+        },
+        {
+          "title": "Areas of 2D Shapes Guide",
+          "type": "YouTube",
+          "url": "https://youtu.be/JnLDmw3bbuw?si=f8zjcmOhwRKjZaAw"
+        },
+        {
+          "title": "Volumes of 3D Shapes Guide",
+          "type": "YouTube",
+          "url": "https://youtu.be/VYGrZZEPq5Y?si=IlrYB0eV0JQ0GsrA"
+        }
+      ]
+    },
+    {
+      "topic_id": "12_applied_mathematics",
+      "topic_name": "Applied Mathematics",
+      "branch": [
+        "Applied Mathematics"
+      ],
+      "difficulty": "Intermediate",
+      "explanation_sections": 16,
+      "approx_explanation_words": 1677,
+      "formula_records": 41,
+      "worked_examples": 5,
+      "questions": 66,
+      "sources": 4,
+      "website_sources": 2,
+      "youtube_sources": 2,
+      "subtopics": 14,
+      "prerequisites": 5,
+      "related_topics": 8,
+      "question_difficulty": {
+        "Beginner": 0,
+        "Intermediate": 63,
+        "Advanced": 3
+      },
+      "question_types": {
+        "Numerical": 59,
+        "Higher Order Thinking Skills": 15,
+        "Conceptual": 14,
+        "Word Problem": 15
+      },
+      "answer_distribution": {
+        "A": 17,
+        "B": 16,
+        "C": 17,
+        "D": 16
+      },
+      "subtopic_names": [
+        "Introduction to Statistics",
+        "Collection and Classification of Data",
+        "Grouped and Ungrouped Data",
+        "Frequency Distribution",
+        "Mean",
+        "Median",
+        "Mode",
+        "Cumulative Frequency",
+        "Ogive",
+        "Introduction to Probability",
+        "Classical Probability",
+        "Experimental Probability",
+        "Complementary Events",
+        "Probability of Compound Events"
+      ],
+      "prerequisite_names": [
+        "Data Handling",
+        "Frequency Distribution",
+        "Basics of Mean, Median and Mode",
+        "Basic Probability",
+        "Fractions and Percentages"
+      ],
+      "related_topic_names": [
+        "Permutations and Combinations",
+        "Conditional Probability",
+        "Bayes' Theorem",
+        "Random Variables",
+        "Probability Distributions",
+        "Binomial Distribution",
+        "Normal Distribution",
+        "Advanced Statistical Analysis"
+      ],
+      "source_entries": [
+        {
+          "title": "Introduction to Statistics",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/statistics/"
+        },
+        {
+          "title": "Statistics Top 10 Must Knowns",
+          "type": "YouTube",
+          "url": "https://youtu.be/_Pyi12dn4Kw?si=cj5Z20DOsgTbMpP9"
+        },
+        {
+          "title": "Introduction to Probability",
+          "type": "Website",
+          "url": "https://www.geeksforgeeks.org/maths/probability-in-maths/"
+        },
+        {
+          "title": "Probability Top 10 Must Knowns",
+          "type": "YouTube",
+          "url": "https://youtu.be/LgLgexX7iTs?si=lEjzMG2u-dd4qDfa"
+        }
+      ]
+    }
+  ],
+  "question_bank_profile": {
+    "total_questions": 582,
+    "difficulty_distribution": {
+      "Beginner": {
+        "count": 27,
+        "percentage": 4.64
+      },
+      "Intermediate": {
+        "count": 372,
+        "percentage": 63.92
+      },
+      "Advanced": {
+        "count": 183,
+        "percentage": 31.44
+      }
+    },
+    "question_type_tag_counts": {
+      "Conceptual": 155,
+      "Numerical": 445,
+      "Higher Order Thinking Skills": 237,
+      "Word Problem": 128,
+      "Case Based": 10,
+      "To Prove": 57
+    },
+    "answer_position_distribution": {
+      "A": {
+        "count": 146,
+        "percentage": 25.09
+      },
+      "B": {
+        "count": 142,
+        "percentage": 24.4
+      },
+      "C": {
+        "count": 151,
+        "percentage": 25.95
+      },
+      "D": {
+        "count": 143,
+        "percentage": 24.57
+      }
+    },
+    "time_limit_labels": {
+      "2 min": 7,
+      "1 min": 2,
+      "3 min": 15,
+      "4 min": 8,
+      "6 min": 1,
+      "5 min": 1,
+      "2 minutes": 82,
+      "3 minutes": 314,
+      "4 minutes": 90,
+      "5 minutes": 33,
+      "6 minutes": 15,
+      "1 minute": 9,
+      "7 minutes": 4,
+      "8 minutes": 1
+    },
+    "longest_same_answer_run_by_topic": {
+      "01_number_system": 2,
+      "02_polynomials": 2,
+      "03_system_of_lines": 2,
+      "04_quadratic_equations": 2,
+      "05_arithmetic_progression": 2,
+      "06_coordinate_geometry": 2,
+      "07_triangles": 1,
+      "08_circles": 2,
+      "09_trigonometry": 2,
+      "10_applications_of_trigonometry": 2,
+      "11_mensuration": 3,
+      "12_applied_mathematics": 2
+    }
+  },
+  "source_catalogue_profile": {
+    "total_source_entries": 52,
+    "unique_urls": 52,
+    "source_type_distribution": {
+      "Website": 29,
+      "YouTube": 23
+    },
+    "domain_distribution": {
+      "geeksforgeeks.org": 18,
+      "youtu.be": 23,
+      "en.wikipedia.org": 7,
+      "flexbooks.ck12.org": 2,
+      "desmos.com": 1,
+      "khanacademy.org": 1
+    }
+  },
+  "archive_structure": {
+    "topic_folders": 12,
+    "topic_content_files": 60,
+    "root_metadata_files": 1,
+    "total_json_files": 61,
+    "all_json_files_parse": true,
+    "all_expected_topic_files_present": true
+  }
+}

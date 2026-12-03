@@ -1,6 +1,6 @@
 # MathAPI - API Services
 
-> A RESTfUL API SERVICES designed for students and developers pursuing mathematics and related fields. Provides structured access to topic explanations, step-by-step worked examples, practice questions, and concise formula sheets across various branches of mathematics.
+> A RESTFUL API SERVICES designed for students and developers pursuing mathematics and related fields. Provides structured access to topic explanations, step-by-step worked examples, practice questions, and concise formula sheets across various branches of mathematics.
 
 [![Documentations](https://img.shields.io/badge/Documentation-blue?style=for-the-badge&logo=fastapi&logoColor=white)](https://mathapi.vercel.app/docs)
 
@@ -121,6 +121,8 @@ MathAPI/
   │   ├── index.html
   │   ├── style.css
   │   └── index.js
+  │
+  ├── db_repots/                  # Remote Database Reports
   │
   ├── pyproject.toml                  # UV based dependency management
   ├── requirements.txt                # PIP based dependency management
