@@ -21,5 +21,3 @@ uv.lock
 
 # Pytest
 .pytest_cache/
-
-# MathAPI - Version 1.0
