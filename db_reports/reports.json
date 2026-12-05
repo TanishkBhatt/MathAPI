@@ -1,18 +1,20 @@
 {
   "report_title": "MathAPI Database — Project and Content Report",
-  "report_version": "1.0",
   "project_summary": "MathAPI is a structured mathematics content database organized into 12 topic areas. Each topic contains explanations, formulae, worked examples, multiple-choice questions, and learning sources.",
   "scope": {
-    "basis": "Counts and classifications extracted from the supplied final ZIP archive.",
+    "basis": "All inventory counts, topic classifications, question tags, answer positions, source records, and structural checks were recalculated directly from the supplied MathDB(1).zip archive.",
     "coverage": [
       "Archive and JSON inventory",
       "Topic metadata and subtopic coverage",
       "Explanation, formula, worked-example, question and source counts",
       "Question difficulty and question-type distributions",
       "Correct-answer position distribution",
-      "Source type and domain distribution"
+      "Expected-time-limit labels",
+      "Source type and domain distribution",
+      "Structural question completeness checks",
+      "Single-dollar LaTeX delimiter consistency check"
     ],
-    "interpretation": "Word counts are approximate text counts from explanation JSON content. Question-type totals are tag counts and may overlap because a question can have multiple tags. This is a descriptive database report, not an independent mathematical re-solution of every question."
+    "interpretation": "Word counts are approximate text counts from explanation JSON content. Question-type totals are tag counts and may overlap because a question can have multiple tags. This is a descriptive database report with structural validation; it is not an independent mathematical re-solution of every question."
   },
   "database_overview": {
     "topics": 12,
@@ -24,6 +26,7 @@
     "worked_examples": 60,
     "questions": 582,
     "source_entries": 52,
+    "unique_source_urls": 52,
     "subtopics": 145,
     "prerequisites": 55,
     "related_topic_entries": 58
@@ -35,7 +38,7 @@
       "branch": [
         "Number Theory"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 15,
       "approx_explanation_words": 2426,
       "formula_records": 26,
@@ -47,24 +50,45 @@
       "subtopics": 15,
       "prerequisites": 3,
       "related_topics": 5,
+      "beginner_questions": 11,
+      "intermediate_questions": 13,
+      "advanced_questions": 10,
+      "answer_A": 8,
+      "answer_B": 8,
+      "answer_C": 9,
+      "answer_D": 9,
+      "numerical_tags": 20,
+      "hots_tags": 17,
+      "conceptual_tags": 17,
+      "word_problem_tags": 5,
+      "to_prove_tags": 1,
+      "case_based_tags": 2,
       "question_difficulty": {
-        "Beginner": 4,
-        "Intermediate": 20,
+        "Beginner": 11,
+        "Intermediate": 13,
         "Advanced": 10
       },
       "question_types": {
+        "Conceptual": 17,
         "Numerical": 20,
         "Higher Order Thinking Skills": 17,
-        "Conceptual": 17,
         "Word Problem": 5,
-        "To Prove": 1,
-        "Case Based": 2
+        "Case Based": 2,
+        "To Prove": 1
       },
       "answer_distribution": {
+        "D": 9,
         "A": 8,
         "B": 8,
-        "C": 9,
-        "D": 9
+        "C": 9
+      },
+      "time_limit_distribution": {
+        "2 min": 7,
+        "1 min": 2,
+        "3 min": 15,
+        "4 min": 8,
+        "6 min": 1,
+        "5 min": 1
       },
       "subtopic_names": [
         "Natural Numbers",
@@ -129,7 +153,7 @@
       "branch": [
         "Algebra"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 11,
       "approx_explanation_words": 1735,
       "formula_records": 21,
@@ -141,23 +165,41 @@
       "subtopics": 16,
       "prerequisites": 5,
       "related_topics": 5,
+      "beginner_questions": 13,
+      "intermediate_questions": 18,
+      "advanced_questions": 8,
+      "answer_A": 9,
+      "answer_B": 10,
+      "answer_C": 10,
+      "answer_D": 10,
+      "numerical_tags": 30,
+      "hots_tags": 25,
+      "conceptual_tags": 20,
+      "word_problem_tags": 2,
+      "to_prove_tags": 0,
+      "case_based_tags": 2,
       "question_difficulty": {
-        "Beginner": 5,
-        "Intermediate": 26,
+        "Beginner": 13,
+        "Intermediate": 18,
         "Advanced": 8
       },
       "question_types": {
+        "Conceptual": 20,
         "Numerical": 30,
         "Higher Order Thinking Skills": 25,
-        "Conceptual": 20,
         "Word Problem": 2,
         "Case Based": 2
       },
       "answer_distribution": {
         "A": 9,
-        "B": 10,
+        "D": 10,
         "C": 10,
-        "D": 10
+        "B": 10
+      },
+      "time_limit_distribution": {
+        "2 minutes": 13,
+        "3 minutes": 19,
+        "4 minutes": 7
       },
       "subtopic_names": [
         "Introduction to Polynomials",
@@ -230,7 +272,7 @@
       "branch": [
         "Algebra"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 9,
       "approx_explanation_words": 1280,
       "formula_records": 14,
@@ -242,22 +284,42 @@
       "subtopics": 12,
       "prerequisites": 3,
       "related_topics": 5,
+      "beginner_questions": 10,
+      "intermediate_questions": 15,
+      "advanced_questions": 10,
+      "answer_A": 9,
+      "answer_B": 8,
+      "answer_C": 9,
+      "answer_D": 9,
+      "numerical_tags": 30,
+      "hots_tags": 20,
+      "conceptual_tags": 6,
+      "word_problem_tags": 16,
+      "to_prove_tags": 0,
+      "case_based_tags": 0,
       "question_difficulty": {
-        "Beginner": 4,
-        "Intermediate": 21,
+        "Beginner": 10,
+        "Intermediate": 15,
         "Advanced": 10
       },
       "question_types": {
+        "Conceptual": 6,
         "Numerical": 30,
         "Higher Order Thinking Skills": 20,
-        "Conceptual": 6,
         "Word Problem": 16
       },
       "answer_distribution": {
-        "A": 9,
+        "D": 9,
         "B": 8,
-        "C": 9,
-        "D": 9
+        "A": 9,
+        "C": 9
+      },
+      "time_limit_distribution": {
+        "2 minutes": 7,
+        "3 minutes": 5,
+        "4 minutes": 10,
+        "5 minutes": 6,
+        "6 minutes": 7
       },
       "subtopic_names": [
         "Introduction to Linear Equations in Two Variables",
@@ -314,7 +376,7 @@
       "branch": [
         "Algebra"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 8,
       "approx_explanation_words": 1166,
       "formula_records": 13,
@@ -326,22 +388,43 @@
       "subtopics": 12,
       "prerequisites": 5,
       "related_topics": 5,
+      "beginner_questions": 21,
+      "intermediate_questions": 16,
+      "advanced_questions": 12,
+      "answer_A": 13,
+      "answer_B": 12,
+      "answer_C": 12,
+      "answer_D": 12,
+      "numerical_tags": 36,
+      "hots_tags": 21,
+      "conceptual_tags": 18,
+      "word_problem_tags": 14,
+      "to_prove_tags": 0,
+      "case_based_tags": 0,
       "question_difficulty": {
-        "Beginner": 13,
-        "Intermediate": 24,
+        "Beginner": 21,
+        "Intermediate": 16,
         "Advanced": 12
       },
       "question_types": {
-        "Numerical": 36,
-        "Higher Order Thinking Skills": 21,
         "Conceptual": 18,
+        "Higher Order Thinking Skills": 21,
+        "Numerical": 36,
         "Word Problem": 14
       },
       "answer_distribution": {
-        "A": 13,
+        "D": 12,
         "B": 12,
         "C": 12,
-        "D": 12
+        "A": 13
+      },
+      "time_limit_distribution": {
+        "2 minutes": 13,
+        "3 minutes": 13,
+        "4 minutes": 12,
+        "1 minute": 4,
+        "5 minutes": 6,
+        "6 minutes": 1
       },
       "subtopic_names": [
         "Introduction to Quadratic Equations",
@@ -400,7 +483,7 @@
       "branch": [
         "Algebra"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 8,
       "approx_explanation_words": 1162,
       "formula_records": 14,
@@ -412,23 +495,45 @@
       "subtopics": 15,
       "prerequisites": 5,
       "related_topics": 5,
+      "beginner_questions": 27,
+      "intermediate_questions": 18,
+      "advanced_questions": 25,
+      "answer_A": 17,
+      "answer_B": 18,
+      "answer_C": 17,
+      "answer_D": 18,
+      "numerical_tags": 63,
+      "hots_tags": 36,
+      "conceptual_tags": 9,
+      "word_problem_tags": 11,
+      "to_prove_tags": 0,
+      "case_based_tags": 1,
       "question_difficulty": {
-        "Beginner": 0,
-        "Intermediate": 45,
+        "Intermediate": 18,
+        "Beginner": 27,
         "Advanced": 25
       },
       "question_types": {
-        "Numerical": 63,
-        "Higher Order Thinking Skills": 36,
         "Conceptual": 9,
+        "Higher Order Thinking Skills": 36,
+        "Numerical": 63,
         "Word Problem": 11,
         "Case Based": 1
       },
       "answer_distribution": {
         "A": 17,
-        "B": 18,
         "C": 17,
+        "B": 18,
         "D": 18
+      },
+      "time_limit_distribution": {
+        "3 minutes": 30,
+        "2 minutes": 3,
+        "4 minutes": 14,
+        "5 minutes": 11,
+        "6 minutes": 7,
+        "7 minutes": 4,
+        "8 minutes": 1
       },
       "subtopic_names": [
         "Introduction to Sequences",
@@ -495,7 +600,7 @@
       "branch": [
         "Coordinate Geometry"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 10,
       "approx_explanation_words": 1335,
       "formula_records": 16,
@@ -507,22 +612,40 @@
       "subtopics": 14,
       "prerequisites": 6,
       "related_topics": 7,
+      "beginner_questions": 17,
+      "intermediate_questions": 13,
+      "advanced_questions": 15,
+      "answer_A": 11,
+      "answer_B": 11,
+      "answer_C": 12,
+      "answer_D": 11,
+      "numerical_tags": 37,
+      "hots_tags": 21,
+      "conceptual_tags": 7,
+      "word_problem_tags": 0,
+      "to_prove_tags": 0,
+      "case_based_tags": 3,
       "question_difficulty": {
-        "Beginner": 1,
-        "Intermediate": 29,
+        "Beginner": 17,
+        "Intermediate": 13,
         "Advanced": 15
       },
       "question_types": {
+        "Conceptual": 7,
         "Numerical": 37,
         "Higher Order Thinking Skills": 21,
-        "Conceptual": 7,
         "Case Based": 3
       },
       "answer_distribution": {
-        "A": 11,
-        "B": 11,
         "C": 12,
-        "D": 11
+        "D": 11,
+        "A": 11,
+        "B": 11
+      },
+      "time_limit_distribution": {
+        "1 minute": 5,
+        "2 minutes": 26,
+        "3 minutes": 14
       },
       "subtopic_names": [
         "Introduction to Coordinate Geometry",
@@ -586,7 +709,7 @@
       "branch": [
         "Geometry"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 13,
       "approx_explanation_words": 2327,
       "formula_records": 22,
@@ -598,23 +721,39 @@
       "subtopics": 13,
       "prerequisites": 3,
       "related_topics": 3,
+      "beginner_questions": 18,
+      "intermediate_questions": 4,
+      "advanced_questions": 26,
+      "answer_A": 12,
+      "answer_B": 12,
+      "answer_C": 12,
+      "answer_D": 12,
+      "numerical_tags": 29,
+      "hots_tags": 9,
+      "conceptual_tags": 21,
+      "word_problem_tags": 4,
+      "to_prove_tags": 18,
+      "case_based_tags": 0,
       "question_difficulty": {
-        "Beginner": 0,
-        "Intermediate": 22,
-        "Advanced": 26
+        "Advanced": 26,
+        "Intermediate": 4,
+        "Beginner": 18
       },
       "question_types": {
-        "Numerical": 29,
-        "Higher Order Thinking Skills": 9,
         "Conceptual": 21,
-        "Word Problem": 4,
-        "To Prove": 18
+        "To Prove": 18,
+        "Higher Order Thinking Skills": 9,
+        "Numerical": 29,
+        "Word Problem": 4
       },
       "answer_distribution": {
-        "A": 12,
-        "B": 12,
         "C": 12,
-        "D": 12
+        "B": 12,
+        "D": 12,
+        "A": 12
+      },
+      "time_limit_distribution": {
+        "3 minutes": 48
       },
       "subtopic_names": [
         "Introduction to Triangles",
@@ -675,7 +814,7 @@
       "branch": [
         "Geometry"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 14,
       "approx_explanation_words": 1982,
       "formula_records": 20,
@@ -687,23 +826,39 @@
       "subtopics": 14,
       "prerequisites": 5,
       "related_topics": 3,
+      "beginner_questions": 9,
+      "intermediate_questions": 9,
+      "advanced_questions": 30,
+      "answer_A": 12,
+      "answer_B": 12,
+      "answer_C": 14,
+      "answer_D": 10,
+      "numerical_tags": 22,
+      "hots_tags": 10,
+      "conceptual_tags": 26,
+      "word_problem_tags": 2,
+      "to_prove_tags": 24,
+      "case_based_tags": 0,
       "question_difficulty": {
-        "Beginner": 0,
-        "Intermediate": 18,
-        "Advanced": 30
+        "Intermediate": 9,
+        "Advanced": 30,
+        "Beginner": 9
       },
       "question_types": {
+        "Conceptual": 26,
+        "To Prove": 24,
         "Numerical": 22,
         "Higher Order Thinking Skills": 10,
-        "Conceptual": 26,
-        "Word Problem": 2,
-        "To Prove": 24
+        "Word Problem": 2
       },
       "answer_distribution": {
         "A": 12,
-        "B": 12,
         "C": 14,
+        "B": 12,
         "D": 10
+      },
+      "time_limit_distribution": {
+        "3 minutes": 48
       },
       "subtopic_names": [
         "Introduction to Circles",
@@ -762,7 +917,7 @@
       "branch": [
         "Trigonometry"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 8,
       "approx_explanation_words": 1234,
       "formula_records": 19,
@@ -774,22 +929,40 @@
       "subtopics": 5,
       "prerequisites": 5,
       "related_topics": 5,
+      "beginner_questions": 17,
+      "intermediate_questions": 15,
+      "advanced_questions": 18,
+      "answer_A": 13,
+      "answer_B": 11,
+      "answer_C": 14,
+      "answer_D": 12,
+      "numerical_tags": 27,
+      "hots_tags": 28,
+      "conceptual_tags": 11,
+      "word_problem_tags": 0,
+      "to_prove_tags": 14,
+      "case_based_tags": 0,
       "question_difficulty": {
-        "Beginner": 0,
-        "Intermediate": 32,
-        "Advanced": 18
+        "Beginner": 17,
+        "Advanced": 18,
+        "Intermediate": 15
       },
       "question_types": {
         "Numerical": 27,
-        "Higher Order Thinking Skills": 28,
         "Conceptual": 11,
-        "To Prove": 14
+        "To Prove": 14,
+        "Higher Order Thinking Skills": 28
       },
       "answer_distribution": {
         "A": 13,
-        "B": 11,
         "C": 14,
+        "B": 11,
         "D": 12
+      },
+      "time_limit_distribution": {
+        "2 minutes": 16,
+        "3 minutes": 24,
+        "4 minutes": 10
       },
       "subtopic_names": [
         "Introduction to Trigonometry",
@@ -846,7 +1019,7 @@
       "branch": [
         "Trigonometry"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 9,
       "approx_explanation_words": 1350,
       "formula_records": 14,
@@ -858,22 +1031,40 @@
       "subtopics": 7,
       "prerequisites": 5,
       "related_topics": 2,
+      "beginner_questions": 8,
+      "intermediate_questions": 22,
+      "advanced_questions": 2,
+      "answer_A": 7,
+      "answer_B": 8,
+      "answer_C": 8,
+      "answer_D": 9,
+      "numerical_tags": 31,
+      "hots_tags": 3,
+      "conceptual_tags": 0,
+      "word_problem_tags": 29,
+      "to_prove_tags": 0,
+      "case_based_tags": 2,
       "question_difficulty": {
-        "Beginner": 0,
-        "Intermediate": 30,
+        "Beginner": 8,
+        "Intermediate": 22,
         "Advanced": 2
       },
       "question_types": {
-        "Numerical": 31,
-        "Higher Order Thinking Skills": 3,
         "Word Problem": 29,
-        "Case Based": 2
+        "Numerical": 31,
+        "Case Based": 2,
+        "Higher Order Thinking Skills": 3
       },
       "answer_distribution": {
-        "A": 7,
+        "D": 9,
         "B": 8,
-        "C": 8,
-        "D": 9
+        "A": 7,
+        "C": 8
+      },
+      "time_limit_distribution": {
+        "2 minutes": 4,
+        "4 minutes": 20,
+        "3 minutes": 8
       },
       "subtopic_names": [
         "Applications of Trigonometry",
@@ -914,7 +1105,7 @@
       "branch": [
         "Geometry"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 8,
       "approx_explanation_words": 1269,
       "formula_records": 56,
@@ -926,22 +1117,40 @@
       "subtopics": 8,
       "prerequisites": 5,
       "related_topics": 5,
+      "beginner_questions": 25,
+      "intermediate_questions": 17,
+      "advanced_questions": 24,
+      "answer_A": 18,
+      "answer_B": 16,
+      "answer_C": 17,
+      "answer_D": 15,
+      "numerical_tags": 61,
+      "hots_tags": 32,
+      "conceptual_tags": 6,
+      "word_problem_tags": 30,
+      "to_prove_tags": 0,
+      "case_based_tags": 0,
       "question_difficulty": {
-        "Beginner": 0,
-        "Intermediate": 42,
-        "Advanced": 24
+        "Intermediate": 17,
+        "Advanced": 24,
+        "Beginner": 25
       },
       "question_types": {
         "Numerical": 61,
-        "Higher Order Thinking Skills": 32,
         "Conceptual": 6,
-        "Word Problem": 30
+        "Word Problem": 30,
+        "Higher Order Thinking Skills": 32
       },
       "answer_distribution": {
         "A": 18,
-        "B": 16,
         "C": 17,
+        "B": 16,
         "D": 15
+      },
+      "time_limit_distribution": {
+        "3 minutes": 42,
+        "5 minutes": 10,
+        "4 minutes": 14
       },
       "subtopic_names": [
         "Introduction to 2D Figures",
@@ -996,7 +1205,7 @@
       "branch": [
         "Applied Mathematics"
       ],
-      "difficulty": "Intermediate",
+      "topic_difficulty": "Intermediate",
       "explanation_sections": 16,
       "approx_explanation_words": 1677,
       "formula_records": 41,
@@ -1008,22 +1217,39 @@
       "subtopics": 14,
       "prerequisites": 5,
       "related_topics": 8,
+      "beginner_questions": 41,
+      "intermediate_questions": 22,
+      "advanced_questions": 3,
+      "answer_A": 17,
+      "answer_B": 16,
+      "answer_C": 17,
+      "answer_D": 16,
+      "numerical_tags": 59,
+      "hots_tags": 15,
+      "conceptual_tags": 14,
+      "word_problem_tags": 15,
+      "to_prove_tags": 0,
+      "case_based_tags": 0,
       "question_difficulty": {
-        "Beginner": 0,
-        "Intermediate": 63,
-        "Advanced": 3
+        "Beginner": 41,
+        "Advanced": 3,
+        "Intermediate": 22
       },
       "question_types": {
         "Numerical": 59,
+        "Word Problem": 15,
         "Higher Order Thinking Skills": 15,
-        "Conceptual": 14,
-        "Word Problem": 15
+        "Conceptual": 14
       },
       "answer_distribution": {
-        "A": 17,
-        "B": 16,
         "C": 17,
-        "D": 16
+        "D": 16,
+        "B": 16,
+        "A": 17
+      },
+      "time_limit_distribution": {
+        "3 minutes": 63,
+        "4 minutes": 3
       },
       "subtopic_names": [
         "Introduction to Statistics",
@@ -1086,12 +1312,12 @@
     "total_questions": 582,
     "difficulty_distribution": {
       "Beginner": {
-        "count": 27,
-        "percentage": 4.64
+        "count": 217,
+        "percentage": 37.29
       },
       "Intermediate": {
-        "count": 372,
-        "percentage": 63.92
+        "count": 182,
+        "percentage": 31.27
       },
       "Advanced": {
         "count": 183,
@@ -1099,12 +1325,12 @@
       }
     },
     "question_type_tag_counts": {
-      "Conceptual": 155,
       "Numerical": 445,
       "Higher Order Thinking Skills": 237,
+      "Conceptual": 155,
       "Word Problem": 128,
-      "Case Based": 10,
-      "To Prove": 57
+      "To Prove": 57,
+      "Case Based": 10
     },
     "answer_position_distribution": {
       "A": {
@@ -1124,19 +1350,29 @@
         "percentage": 24.57
       }
     },
-    "time_limit_labels": {
-      "2 min": 7,
+    "time_limit_labels_raw": {
       "1 min": 2,
-      "3 min": 15,
-      "4 min": 8,
-      "6 min": 1,
-      "5 min": 1,
-      "2 minutes": 82,
-      "3 minutes": 314,
-      "4 minutes": 90,
-      "5 minutes": 33,
-      "6 minutes": 15,
       "1 minute": 9,
+      "2 min": 7,
+      "2 minutes": 82,
+      "3 min": 15,
+      "3 minutes": 314,
+      "4 min": 8,
+      "4 minutes": 90,
+      "5 min": 1,
+      "5 minutes": 33,
+      "6 min": 1,
+      "6 minutes": 15,
+      "7 minutes": 4,
+      "8 minutes": 1
+    },
+    "time_limit_labels_normalized": {
+      "1 minute": 11,
+      "2 minutes": 89,
+      "3 minutes": 329,
+      "4 minutes": 98,
+      "5 minutes": 34,
+      "6 minutes": 16,
       "7 minutes": 4,
       "8 minutes": 1
     },
@@ -1163,13 +1399,453 @@
       "YouTube": 23
     },
     "domain_distribution": {
-      "geeksforgeeks.org": 18,
       "youtu.be": 23,
+      "geeksforgeeks.org": 18,
       "en.wikipedia.org": 7,
       "flexbooks.ck12.org": 2,
       "desmos.com": 1,
       "khanacademy.org": 1
-    }
+    },
+    "source_entries": [
+      {
+        "topic_id": "01_number_system",
+        "topic_name": "Number System",
+        "title": "Classification of Numbers",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/types-of-numbers/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "01_number_system",
+        "topic_name": "Number System",
+        "title": "Classification of Numbers Guide",
+        "type": "YouTube",
+        "url": "https://youtu.be/vbPUS-0Wbv4?si=lipOIo61l625nmH_",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "01_number_system",
+        "topic_name": "Number System",
+        "title": "Laws of Exponents Guide",
+        "type": "YouTube",
+        "url": "https://youtu.be/fYI4uDrbEW0?si=og-0ENKZJ0y1nHUu",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "01_number_system",
+        "topic_name": "Number System",
+        "title": "Square Root of 2 Wikipedia",
+        "type": "Website",
+        "url": "https://en.wikipedia.org/wiki/Square_root_of_2",
+        "domain": "en.wikipedia.org"
+      },
+      {
+        "topic_id": "01_number_system",
+        "topic_name": "Number System",
+        "title": "Properties of Real Numbers",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/properties-of-real-numbers/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "02_polynomials",
+        "topic_name": "Polynomials",
+        "title": "Graph of Polynomial Functions",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/graph-of-polynomial-functions/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "02_polynomials",
+        "topic_name": "Polynomials",
+        "title": "About Vieta's Formula",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/vietas-formula/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "02_polynomials",
+        "topic_name": "Polynomials",
+        "title": "Synthetic Division of Polynomials Guide",
+        "type": "YouTube",
+        "url": "https://youtu.be/FxHWoUOq2iQ?si=QQgDpYDIh_pAReaI",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "02_polynomials",
+        "topic_name": "Polynomials",
+        "title": "Idea of Algebraic Identities",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/algebraic-identities/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "02_polynomials",
+        "topic_name": "Polynomials",
+        "title": "Remainder Theorem Guide",
+        "type": "YouTube",
+        "url": "https://youtu.be/p1lSRAeEMR0?si=nSivm0L5QSbBLJ6F",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "02_polynomials",
+        "topic_name": "Polynomials",
+        "title": "Factoring Trinomials Guide",
+        "type": "YouTube",
+        "url": "https://youtu.be/-4jANGlJRSY?si=DDK0Z8zWPVCeBh5Q",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "03_system_of_lines",
+        "topic_name": "System Of Lines",
+        "title": "Introduction to System of Linear Equations",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/engineering-mathematics/system-linear-equations/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "03_system_of_lines",
+        "topic_name": "System Of Lines",
+        "title": "Graphing Linear Equation in Two Variables",
+        "type": "Website",
+        "url": "https://flexbooks.ck12.org/cbook/ck-12-cbse-math-class-9/section/4.3/primary/lesson/graph-of-a-linear-equation-in-two-variables/",
+        "domain": "flexbooks.ck12.org"
+      },
+      {
+        "topic_id": "03_system_of_lines",
+        "topic_name": "System Of Lines",
+        "title": "Linear Relationships Guide",
+        "type": "YouTube",
+        "url": "https://youtu.be/0ofTvk9uAl8?si=bYr82RTCmIT8vytX",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "03_system_of_lines",
+        "topic_name": "System Of Lines",
+        "title": "Methods of solving System of Linear Equations",
+        "type": "YouTube",
+        "url": "https://youtu.be/oKqtgz2eo-Y?si=A3TQKpYTQjS7tIQV",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "04_quadratic_equations",
+        "topic_name": "Quadratic Equations",
+        "title": "Quadratic Formula Wikipedia",
+        "type": "Website",
+        "url": "https://en.wikipedia.org/wiki/Quadratic_formula",
+        "domain": "en.wikipedia.org"
+      },
+      {
+        "topic_id": "04_quadratic_equations",
+        "topic_name": "Quadratic Equations",
+        "title": "Quadratic Equations Desmos Graphing Calculator",
+        "type": "Website",
+        "url": "https://www.desmos.com/calculator/pfdwlq5qhth",
+        "domain": "desmos.com"
+      },
+      {
+        "topic_id": "04_quadratic_equations",
+        "topic_name": "Quadratic Equations",
+        "title": "Quadratic Equations Guide",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/quadratic-equations/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "04_quadratic_equations",
+        "topic_name": "Quadratic Equations",
+        "title": "Solving Quadratic Equations by Factorization",
+        "type": "YouTube",
+        "url": "https://youtu.be/qeByhTF8WEw?si=g-qv4QIBChsu7pbb",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "05_arithmetic_progression",
+        "topic_name": "Arithmetic Progression",
+        "title": "Arithmetic and Geometric Progression",
+        "type": "YouTube",
+        "url": "https://youtu.be/gua96ju_FBk?si=sFR3xC0wTKMuDiPe",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "05_arithmetic_progression",
+        "topic_name": "Arithmetic Progression",
+        "title": "Arithmetic Progression Guide",
+        "type": "YouTube",
+        "url": "https://youtu.be/XZJdyPkCxuE?si=B8NyiC5cpXz08ET8",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "05_arithmetic_progression",
+        "topic_name": "Arithmetic Progression",
+        "title": "Introduction to Arithmetic Progression?",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/what-is-arithmetic-progression/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "05_arithmetic_progression",
+        "topic_name": "Arithmetic Progression",
+        "title": "Sequence Wikipedia",
+        "type": "Website",
+        "url": "https://en.wikipedia.org/wiki/Sequence",
+        "domain": "en.wikipedia.org"
+      },
+      {
+        "topic_id": "05_arithmetic_progression",
+        "topic_name": "Arithmetic Progression",
+        "title": "Arithmetic Progression Wikipedia",
+        "type": "Website",
+        "url": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+        "domain": "en.wikipedia.org"
+      },
+      {
+        "topic_id": "06_coordinate_geometry",
+        "topic_name": "Coordinate Geometry",
+        "title": "Introduction of Coordinate Geometry",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/uses-of-co-ordinate-geometry/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "06_coordinate_geometry",
+        "topic_name": "Coordinate Geometry",
+        "title": "Distance Formula Derivation and Use",
+        "type": "YouTube",
+        "url": "https://youtu.be/wzQstigxbuo",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "06_coordinate_geometry",
+        "topic_name": "Coordinate Geometry",
+        "title": "Coordinate Geometry Basics and Problems",
+        "type": "YouTube",
+        "url": "https://youtu.be/PXnAKcBipKM",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "06_coordinate_geometry",
+        "topic_name": "Coordinate Geometry",
+        "title": "Area of Triangle using Coordinate Geometry",
+        "type": "YouTube",
+        "url": "https://youtu.be/70zQzMPNIKQ",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "07_triangles",
+        "topic_name": "Triangles",
+        "title": "Congruency of Triangles",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/congruence-of-triangles/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "07_triangles",
+        "topic_name": "Triangles",
+        "title": "Similarity of Triangles",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/similar-triangles/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "07_triangles",
+        "topic_name": "Triangles",
+        "title": "Pythagorean Theorem Wikipedia",
+        "type": "Website",
+        "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+        "domain": "en.wikipedia.org"
+      },
+      {
+        "topic_id": "07_triangles",
+        "topic_name": "Triangles",
+        "title": "Components of Traingles Intractive Review",
+        "type": "Website",
+        "url": "https://flexbooks.ck12.org/cbook/ck-12-cbse-maths-class-7/section/6.1/primary/lesson/triangle-review/",
+        "domain": "flexbooks.ck12.org"
+      },
+      {
+        "topic_id": "07_triangles",
+        "topic_name": "Triangles",
+        "title": "Triangles Top Must-Known Theorems",
+        "type": "YouTube",
+        "url": "https://youtu.be/4bxXOfr5tXQ?si=xgWYUKhLCbQaRVGn",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "08_circles",
+        "topic_name": "Circles",
+        "title": "Circle Terminologies",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/circles/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "08_circles",
+        "topic_name": "Circles",
+        "title": "Cyclic Quadrilateral Wikipedia",
+        "type": "Website",
+        "url": "https://en.wikipedia.org/wiki/Cyclic_quadrilateral",
+        "domain": "en.wikipedia.org"
+      },
+      {
+        "topic_id": "08_circles",
+        "topic_name": "Circles",
+        "title": "Tangents to a Circle",
+        "type": "Website",
+        "url": "https://en.wikipedia.org/wiki/Tangent_lines_to_circles",
+        "domain": "en.wikipedia.org"
+      },
+      {
+        "topic_id": "08_circles",
+        "topic_name": "Circles",
+        "title": "Circles Top Must-Known Theorems",
+        "type": "YouTube",
+        "url": "https://youtu.be/u2OYPDu_mhk?si=TYYVsGpczspqneE6",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "09_trigonometry",
+        "topic_name": "Trigonometry",
+        "title": "Introduction to Trigonometry",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/introduction-to-trigonometry-class-10-maths-notes-chapter-8/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "09_trigonometry",
+        "topic_name": "Trigonometry",
+        "title": "Complete Trigonometry Guide",
+        "type": "Website",
+        "url": "https://www.khanacademy.org/math/trigonometry",
+        "domain": "khanacademy.org"
+      },
+      {
+        "topic_id": "09_trigonometry",
+        "topic_name": "Trigonometry",
+        "title": "Trigonometry Top 10 Must Knowns",
+        "type": "YouTube",
+        "url": "https://youtu.be/v4eUxyMip0c?si=ojpe7mCy0aPQVSGL",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "09_trigonometry",
+        "topic_name": "Trigonometry",
+        "title": "Pythagorean Identities",
+        "type": "YouTube",
+        "url": "https://youtu.be/TpADRvW8zm8?si=Sy9uuj9ZfGLhMhSv",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "09_trigonometry",
+        "topic_name": "Trigonometry",
+        "title": "Trigonometry for Beginners",
+        "type": "YouTube",
+        "url": "https://youtu.be/Liuipcb5_8U?si=ViGMqgVjSMOiVF10",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "10_applications_of_trigonometry",
+        "topic_name": "Applications Of Trigonometry",
+        "title": "Applications of Trigonometry",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/applications-of-trigonometry/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "10_applications_of_trigonometry",
+        "topic_name": "Applications Of Trigonometry",
+        "title": "Trigonometry Applications Guide",
+        "type": "YouTube",
+        "url": "https://youtu.be/sCyQ9DcDp2E?si=XFtXOB4XYwfG4wVa",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "11_mensuration",
+        "topic_name": "Mensuration",
+        "title": "2-Dimensional Shapes Mensuration",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/aptitude/2d-mensuration/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "11_mensuration",
+        "topic_name": "Mensuration",
+        "title": "3-Dimensional Shapes Mensuration",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/surface-area-and-volume-of-3d-shapes/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "11_mensuration",
+        "topic_name": "Mensuration",
+        "title": "Areas of 2D Shapes Guide",
+        "type": "YouTube",
+        "url": "https://youtu.be/JnLDmw3bbuw?si=f8zjcmOhwRKjZaAw",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "11_mensuration",
+        "topic_name": "Mensuration",
+        "title": "Volumes of 3D Shapes Guide",
+        "type": "YouTube",
+        "url": "https://youtu.be/VYGrZZEPq5Y?si=IlrYB0eV0JQ0GsrA",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "12_applied_mathematics",
+        "topic_name": "Applied Mathematics",
+        "title": "Introduction to Statistics",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/statistics/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "12_applied_mathematics",
+        "topic_name": "Applied Mathematics",
+        "title": "Statistics Top 10 Must Knowns",
+        "type": "YouTube",
+        "url": "https://youtu.be/_Pyi12dn4Kw?si=cj5Z20DOsgTbMpP9",
+        "domain": "youtu.be"
+      },
+      {
+        "topic_id": "12_applied_mathematics",
+        "topic_name": "Applied Mathematics",
+        "title": "Introduction to Probability",
+        "type": "Website",
+        "url": "https://www.geeksforgeeks.org/maths/probability-in-maths/",
+        "domain": "geeksforgeeks.org"
+      },
+      {
+        "topic_id": "12_applied_mathematics",
+        "topic_name": "Applied Mathematics",
+        "title": "Probability Top 10 Must Knowns",
+        "type": "YouTube",
+        "url": "https://youtu.be/LgLgexX7iTs?si=lEjzMG2u-dd4qDfa",
+        "domain": "youtu.be"
+      }
+    ]
+  },
+  "structural_quality_checks": {
+    "expected_json_files": 61,
+    "actual_json_files": 61,
+    "all_json_files_parse": true,
+    "missing_expected_json_files": [],
+    "unexpected_json_files": [],
+    "all_12_topics_have_5_expected_json_files": true,
+    "questions_with_nonempty_prompt": 582,
+    "questions_with_complete_A_to_D_options": 582,
+    "questions_with_valid_answer_label": 582,
+    "questions_with_matching_topic_id": 582,
+    "duplicate_normalized_question_prompts": 0,
+    "questions_with_empty_solution_sources": 582,
+    "source_entries_with_valid_http_or_https_url_shape": 52,
+    "double_dollar_delimiter_occurrences": 0,
+    "unbalanced_single_dollar_strings": 0,
+    "notes": [
+      "Structural option and answer checks confirm field completeness and answer-label validity, not the mathematical correctness of every keyed answer.",
+      "All question records currently have empty solution_sources arrays; this indicates no per-question solution source links are attached in this archive.",
+      "No question was added or removed while generating this report."
+    ]
   },
   "archive_structure": {
     "topic_folders": 12,
