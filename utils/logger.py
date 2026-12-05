@@ -111,3 +111,5 @@ class RequestLoggingMiddleware:
             f"{_format_params(query)} | {_format_body(body)}",
             flush=True,
         )
+
+# MathAPI - Version 1.0

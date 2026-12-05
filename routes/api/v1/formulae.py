@@ -54,3 +54,5 @@ async def formulae(
         database: AsyncIOMotorClient = Depends(get_db)
     ) -> dict[str, Any]:
     return await get_formulae(database, api_key, topic_id)
+
+# MathAPI - Version 1.0

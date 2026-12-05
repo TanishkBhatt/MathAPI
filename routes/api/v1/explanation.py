@@ -70,3 +70,5 @@ async def explain(
         database: AsyncIOMotorClient = Depends(get_db)
     ) -> dict[str, Any]:
     return await explain_topic(database, api_key, topic_id, include_formulae, include_examples, include_questions, include_sources)
+
+# MathAPI - Version 1.0

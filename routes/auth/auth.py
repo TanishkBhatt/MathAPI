@@ -38,3 +38,5 @@ async def auth(data: AuthRequest, response: Response, database: AsyncIOMotorClie
     if result["message"] == "User Is Already Authenticated":
         response.status_code = status.HTTP_200_OK
     return result
+
+# MathAPI - Version 1.0

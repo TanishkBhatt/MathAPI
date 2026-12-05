@@ -25,3 +25,5 @@ dev = [
 dev = "uvicorn main:app --port 3000 --reload"
 start = "uvicorn main:app --port 3000"
 test = "pytest tests -v"
+
+MathAPI - Version 1.0

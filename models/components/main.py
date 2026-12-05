@@ -47,3 +47,5 @@ class Explain(BaseModel):
     solved_examples: List[Example]
     try_yourself_questions: List[Question]
     sources: List[LearningSource]
+
+# MathAPI - Version 1.0

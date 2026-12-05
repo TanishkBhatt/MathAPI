@@ -46,3 +46,5 @@ def limiting_response(
         },
         headers=headers
     )
+
+# MathAPI - Version 1.0

@@ -5,3 +5,5 @@ class ExplanationResponse(BaseModel):
     success: bool
     message: str
     explanation: Explain
+
+# MathAPI - Version 1.0

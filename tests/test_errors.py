@@ -18,3 +18,5 @@ def test_all_endpoints_401_invalid_key(client, api_base, topic_id):
         path = path.format(topic_id=topic_id)
         resp = client.get(f"{api_base}{path}", headers={"X-API-Key": "bogus"})
         assert resp.status_code == 401, f"{path} should return 401, got {resp.status_code}"
+
+# MathAPI - Version 1.0

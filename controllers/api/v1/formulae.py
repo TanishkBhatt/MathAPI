@@ -30,3 +30,5 @@ async def get_formulae(database: AsyncIOMotorClient, api_key: str | None, topic_
         "total_formulae": len(formulae_data),
         "formulae": formulae_data
     }
+
+# MathAPI - Version 1.0

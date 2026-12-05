@@ -137,3 +137,5 @@ async def authenticate_user(database: AsyncIOMotorClient, auth_data: AuthRequest
             "expiry": time.ctime(exp)
         }
     }
+
+# MathAPI - Version 1.0

@@ -5,3 +5,5 @@ pydantic[email]>=2.13.4
 motor>=3.7.1
 pymongo>=4.17.0
 slowapi>=0.1.9
+
+# MathAPI - Version 1.0

@@ -63,3 +63,5 @@ def test_auth_returns_expiry(client, api_base):
     now = time.time()
     assert time.strptime(expiry, "%a %b %d %H:%M:%S %Y") > time.localtime(now)
     assert time.strptime(expiry, "%a %b %d %H:%M:%S %Y").tm_year - time.localtime(now).tm_year <= 1
+
+# MathAPI - Version 1.0

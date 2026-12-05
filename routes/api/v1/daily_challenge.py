@@ -46,3 +46,5 @@ async def daily_challenge(
         database: AsyncIOMotorClient = Depends(get_db)
     ) -> dict[str, Any]:
     return await get_daily_challenge(database, api_key)
+
+# MathAPI - Version 1.0

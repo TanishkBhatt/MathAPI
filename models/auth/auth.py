@@ -13,3 +13,5 @@ class AuthResponse(BaseModel):
     success: bool
     message: str
     api_key_data: APIKeyData
+
+# MathAPI - Version 1.0

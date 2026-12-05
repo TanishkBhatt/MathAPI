@@ -109,3 +109,5 @@ async def get_daily_challenge(database: AsyncIOMotorClient, api_key: str | None)
         "total_questions": len(questions),
         "questions": questions
     }
+
+# MathAPI - Version 1.0

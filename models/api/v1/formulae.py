@@ -7,3 +7,5 @@ class GetFormulaeResponse(BaseModel):
     message: str
     total_formulae: int
     formulae: List[Formula]
+
+# MathAPI - Version 1.0

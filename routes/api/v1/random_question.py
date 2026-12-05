@@ -50,3 +50,5 @@ async def random_question(
         database: AsyncIOMotorClient = Depends(get_db)
     ) -> dict[str, Any]:
     return await get_random_question(database, api_key)
+
+# MathAPI - Version 1.0

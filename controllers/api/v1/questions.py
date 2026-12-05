@@ -41,3 +41,5 @@ async def get_questions(database: AsyncIOMotorClient, api_key: str | None, topic
         "total_questions": len(selected),
         "questions": selected
     }
+
+# MathAPI - Version 1.0

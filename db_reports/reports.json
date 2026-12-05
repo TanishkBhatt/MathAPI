@@ -1,5 +1,6 @@
 {
-  "report_title": "MathAPI Database — Project and Content Report",
+  "report_title": "MathAPI Database Report",
+  "version": 1.0,
   "project_summary": "MathAPI is a structured mathematics content database organized into 12 topic areas. Each topic contains explanations, formulae, worked examples, multiple-choice questions, and learning sources.",
   "scope": {
     "basis": "All inventory counts, topic classifications, question tags, answer positions, source records, and structural checks were recalculated directly from the supplied MathDB(1).zip archive.",

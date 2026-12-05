@@ -89,3 +89,5 @@ async def validate_api_key(database: AsyncIOMotorClient, api_key: str | None) ->
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Unauthorized Access - Valid API Key Required"
         )
+
+# MathAPI - Version 1.0

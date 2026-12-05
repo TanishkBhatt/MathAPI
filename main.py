@@ -127,3 +127,5 @@ app.add_middleware(RequestLoggingMiddleware)
 @app.exception_handler(RateLimitExceeded)
 async def custom_handler(request: Request, exc: RateLimitExceeded) -> JSONResponse:
     return limiting_response(request, exc)
+
+# MathAPI - Version 1.0

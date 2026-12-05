@@ -45,3 +45,5 @@ async def get_topics(database: AsyncIOMotorClient, api_key: str | None) -> Dict[
         "total_topics": len(topics),
         "topics": topics
     }
+
+# MathAPI - Version 1.0

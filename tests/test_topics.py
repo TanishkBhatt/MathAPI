@@ -20,3 +20,5 @@ def test_topics_missing_key(client, api_base):
 def test_topics_invalid_key(client, api_base):
     resp = client.get(f"{api_base}/api/v1/topics", params={"api_key": "invalid_key_123"})
     assert resp.status_code == 401
+
+# MathAPI - Version 1.0

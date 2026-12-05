@@ -53,3 +53,5 @@ def test_explanation_invalid_topic(client, api_base, auth_headers):
 def test_explanation_missing_topic_id(client, api_base, auth_headers):
     resp = client.get(f"{api_base}/api/v1/explanation", headers=auth_headers)
     assert resp.status_code == 422
+
+# MathAPI - Version 1.0

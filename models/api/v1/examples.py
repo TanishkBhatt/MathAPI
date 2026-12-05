@@ -7,3 +7,5 @@ class GetExamplesResponse(BaseModel):
     message: str
     total_examples: int
     examples: List[Example]
+
+# MathAPI - Version 1.0

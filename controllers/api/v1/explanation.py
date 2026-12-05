@@ -81,3 +81,5 @@ async def explain_topic(database: AsyncIOMotorClient, api_key: str | None, topic
         "message": "Data Successfully Retrieved",
         "explanation": explanation
     }
+
+# MathAPI - Version 1.0

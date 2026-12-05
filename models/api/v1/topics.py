@@ -7,3 +7,5 @@ class GetAllTopicsResponse(BaseModel):
     message: str
     total_topics: int
     topics: List[Topic]
+
+# MathAPI - Version 1.0

@@ -9,3 +9,5 @@ def test_home_success(client, api_base):
     assert "docs" in data
     assert "repo" in data
     assert "author" in data
+
+# MathAPI - Version 1.0

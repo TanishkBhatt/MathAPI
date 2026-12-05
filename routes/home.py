@@ -27,3 +27,5 @@ def home() -> dict[str, Any]:
         "repo": "https://github.com/TanishkBhatt/MathAPI",
         "author": "Tanishk Bhatt - A Student and A Programmer"
     }
+
+# MathAPI - Version 1.0

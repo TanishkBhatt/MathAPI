@@ -34,3 +34,5 @@ async def get_examples(database: AsyncIOMotorClient, api_key: str | None, topic_
         "total_examples": len(examples),
         "examples": examples
     }
+
+# MathAPI - Version 1.0

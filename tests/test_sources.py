@@ -20,3 +20,5 @@ def test_sources_invalid_topic(client, api_base, auth_headers):
         headers=auth_headers,
     )
     assert resp.status_code == 404
+
+# MathAPI - Version 1.0

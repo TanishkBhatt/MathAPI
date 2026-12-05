@@ -30,3 +30,5 @@ async def get_sources(database: AsyncIOMotorClient, api_key: str | None, topic_i
         "total_sources": len(sources_data),
         "sources": sources_data
     }
+
+# MathAPI - Version 1.0

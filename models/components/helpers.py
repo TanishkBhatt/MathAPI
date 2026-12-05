@@ -51,3 +51,5 @@ class SolutionSource(BaseModel):
     source: str
     type: str
     link: str
+
+# MathAPI - Version 1.0

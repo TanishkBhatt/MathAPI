@@ -22,3 +22,5 @@ def test_daily_challenge_missing_key(client, api_base):
 def test_daily_challenge_invalid_key(client, api_base):
     resp = client.get(f"{api_base}/api/v1/daily-challenge", headers={"X-API-Key": "bogus"})
     assert resp.status_code == 401
+
+# MathAPI - Version 1.0

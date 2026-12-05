@@ -13,3 +13,5 @@ class HomeResponse(BaseModel):
     docs: str
     repo: str
     author: str
+
+# MathAPI - Version 1.0

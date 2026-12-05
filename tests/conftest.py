@@ -35,3 +35,5 @@ def api_key(api_base):
     )
     assert resp.status_code == 201, f"Auth failed: {resp.text}"
     return resp.json()["api_key_data"]["api_key"]
+
+# MathAPI - Version 1.0

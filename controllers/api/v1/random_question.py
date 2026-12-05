@@ -33,3 +33,5 @@ async def get_random_question(database: AsyncIOMotorClient, api_key: str | None)
         "message": "Random Question Successfully Retrieved",
         "question": docs[0]
     }
+
+# MathAPI - Version 1.0

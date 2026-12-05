@@ -7,3 +7,5 @@ class GetQuestionsResponse(BaseModel):
     message: str
     total_questions: int
     questions: List[Question]
+
+# MathAPI - Version 1.0

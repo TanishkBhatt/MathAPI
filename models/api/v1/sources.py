@@ -7,3 +7,5 @@ class GetSourcesResponse(BaseModel):
     message: str
     total_sources: int
     sources: List[LearningSource]
+
+# MathAPI - Version 1.0

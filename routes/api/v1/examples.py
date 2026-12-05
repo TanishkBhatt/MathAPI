@@ -59,3 +59,5 @@ async def examples(
         database: AsyncIOMotorClient = Depends(get_db)
     ) -> dict[str, Any]:
     return await get_examples(database, api_key, topic_id, limit)
+
+# MathAPI - Version 1.0

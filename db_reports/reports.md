@@ -1,4 +1,4 @@
-# MathAPI Database — Project & Content Report
+# MathAPI Database Report
 
 ## Overview
 
@@ -310,4 +310,4 @@ The root `topics.json` catalogue defines topic IDs, topic names, branches, diffi
 
 ---
 
-*MathAPI — Mathematics knowledge organized into a structured, topic-wise JSON database.*
+<!-- MathAPI - Version 1.0 -->

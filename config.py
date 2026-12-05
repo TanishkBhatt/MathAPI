@@ -18,3 +18,5 @@ def get_settings():
 
 # CREATING INSTANCE OF SETTINGS
 settings: Settings = get_settings()
+
+# MathAPI - Version 1.0

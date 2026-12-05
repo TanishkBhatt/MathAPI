@@ -207,3 +207,5 @@ Found a bug or have a feature request? Open an issue on the [GitHub repository](
 [![Portfolio](https://img.shields.io/badge/Portfolio-red?style=for-the-badge&logo=vercel&logoColor=white)](https://tanishkbhatt.vercel.app)
 
 ---
+
+<!-- MathAPI - Version 1.0 -->

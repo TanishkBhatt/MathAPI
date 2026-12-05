@@ -123,3 +123,5 @@ async def import_data(
         raise
     except PyMongoError as e:
         raise ConnectionError("Error In Connecting With Database")
+
+# MathAPI - Version 1.0

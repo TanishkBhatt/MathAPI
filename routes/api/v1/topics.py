@@ -46,3 +46,5 @@ async def topics(
         database: AsyncIOMotorClient = Depends(get_db)
     ) -> dict[str, Any]:
     return await get_topics(database, api_key)
+
+# MathAPI - Version 1.0
