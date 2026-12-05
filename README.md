@@ -114,15 +114,15 @@ MathAPI/
   │           ├── daily_challenge.py     # GET /daily-challenge
   │           └── random_question.py     # GET /random-question
   │
-  ├── utils/                      # Database, API auth and limiter functions
-  ├── tests/                      # Pytest integration tests
+  ├── utils/                          # Database, API auth and limiter functions
+  ├── tests/                          # Pytest integration tests
   │
-  ├── app/                        # Static MathLabs frontend
+  ├── app/                            # Static MathLabs frontend
   │   ├── index.html
   │   ├── style.css
   │   └── index.js
   │
-  ├── db_repots/                  # Remote Database Reports
+  ├── db_reports/                     # Remote Database Reports
   │
   ├── pyproject.toml                  # UV based dependency management
   ├── requirements.txt                # PIP based dependency management
